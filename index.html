@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechTrend Electronics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #0f172a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px;
+            width: 250px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .btn {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechTrend Electronics</h1>
+    <p>Your Smart Choice for Smart Gadgets</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+    <h2>Welcome to TechTrend</h2>
+    <p>We provide high-quality electronics at affordable prices. Shop the latest smartphones, laptops, and accessories with secure online payments.</p>
+</div>
+
+<div class="container" id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="Mobile">
+            <h3>Smartphone X</h3>
+            <p>₹25,999</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="Laptop">
+            <h3>Ultra Laptop</h3>
+            <p>₹55,999</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="Headphones">
+            <h3>Wireless Headphones</h3>
+            <p>₹2,999</p>
+            <button class="btn">Buy Now</button>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="about">
+    <h2>About Us</h2>
+    <p>TechTrend Electronics is a B2C e-commerce platform focused on delivering high-quality electronic products with secure payment systems, customer support, and fast delivery services.</p>
+</div>
+
+<div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-form">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn">Submit</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 TechTrend Electronics | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
